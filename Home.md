@@ -9,6 +9,9 @@ This programming language was made by one person in 2024 in python. It's main ad
 
 
 
+
+
 Contributers:
 > Felix543 - Developer
+
 > Dark dot / adthoughtsglobal = Wiki helper
